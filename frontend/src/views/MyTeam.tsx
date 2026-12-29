@@ -85,7 +85,6 @@ const MyTeam: React.FC = () => {
         biography: data.biography,
       },
     });
-    resetInfo(data);
   };
 
   const onLeaveTeam: EventHandler<React.MouseEvent<HTMLButtonElement>> = (
